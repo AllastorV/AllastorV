@@ -23,8 +23,8 @@ I spend most evenings somewhere between a timeline and a terminal: cutting video
 **[LoRA-Harvester](https://github.com/AllastorV/LoRA-Harvester)**: point it at a pile of video and get back a tidy, captioned LoRA dataset. It finds people, crops them, drops the blurry frames and sorts faces into characters.
 <br><sub>pytorch · yolov8 · sam2 · pyqt5</sub>
 
-**[ntsCuda](https://github.com/AllastorV/ntsCuda)**: that warm, smeary VHS look, rendered on the GPU in real time. A CUDA fork of ntscQT.
-<br><sub>python · cuda</sub>
+**[ntsc-rust](https://github.com/AllastorV/ntsc-rust)**: that warm, smeary NTSC and VHS look, rendered on any GPU with `wgpu` compute shaders, live split compare, hardware video export, and analog tape audio. Rebuilt in Rust from ntscQT.
+<br><sub>rust · wgpu · egui · ffmpeg</sub>
 
 **[sd-forge-img2img-tagger](https://github.com/AllastorV/sd-forge-img2img-tagger)**: one click in Forge for WD14 tags and Florence-2 captions.
 <br><sub>python · stable diffusion forge</sub>
@@ -41,6 +41,6 @@ I spend most evenings somewhere between a timeline and a terminal: cutting video
 
 ### 🕯️ the usual toolbox
 
-<br><sub>python · c++ · cuda · openfx · typescript · ffmpeg · blender · davinci resolve · after effects · premiere · mcp</sub>
+<br><sub>rust · wgpu · python · c++ · cuda · openfx · typescript · ffmpeg · blender · davinci resolve · after effects · premiere · mcp</sub>
 
 <p align="center"><sub>pull up a chair. issues and small PRs are always welcome.</sub></p>
