@@ -383,6 +383,7 @@
 <rect x="851.58" y="100.83" width="12.42" height="12.42" rx="2" fill="#3d2a1f"><title>2026-12-08: 0</title></rect>
 <rect x="851.58" y="116.25" width="12.42" height="12.42" rx="2" fill="#3d2a1f"><title>2026-12-09: 0</title></rect>
 <rect x="851.58" y="131.66" width="12.42" height="12.42" rx="2" fill="#f3e4d0"><title>2026-12-10: 1</title></rect>
+<rect x="851.58" y="147.08" width="12.42" height="12.42" rx="2" fill="#3d2a1f"><title>2026-12-11: 0</title></rect>
 <text x="16" y="96.84" font-size="13">mon</text>
 <text x="16" y="127.67" font-size="13">wed</text>
 <text x="16" y="158.5" font-size="13">fri</text>
